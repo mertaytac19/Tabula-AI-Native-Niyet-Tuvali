@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Secrets & Environment Variables (NEVER commit API keys!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.key
+*.pem
+
+# Test artifacts & local demo video (upload to YouTube instead of Git)
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+demo-video/
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.log

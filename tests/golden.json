@@ -1,0 +1,122 @@
+{
+  "schemaVersion": "1.0",
+  "referenceIsoDate": "2026-12-23T12:00:00.000Z",
+  "description": "YZM301 'İçerik Kodsa Test Edilir' dersi deterministik golden set (12 örnek niyet).",
+  "cases": [
+    {
+      "id": "G01",
+      "intent": "Final sınavıma 15 Ocak 2027 09:00 geri sayım koy",
+      "expectedAction": "create",
+      "expectedType": "countdown",
+      "expectedPropAssertions": {
+        "targetStartsWith": "2027-01-15T09:00",
+        "showProgress": false
+      }
+    },
+    {
+      "id": "G02",
+      "intent": "Bugünkü yapılacaklarım: Raporu bitir, Demo videosu çek, GitHub push at",
+      "expectedAction": "create",
+      "expectedType": "todo",
+      "expectedPropAssertions": {
+        "minItems": 3
+      }
+    },
+    {
+      "id": "G03",
+      "intent": "İstanbul hava durumu",
+      "expectedAction": "create",
+      "expectedType": "weather",
+      "expectedPropAssertions": {
+        "city": "İstanbul",
+        "unit": "C"
+      }
+    },
+    {
+      "id": "G04",
+      "intent": "Tokyo dünya saati ekle, analog olsun",
+      "expectedAction": "create",
+      "expectedType": "clock",
+      "expectedPropAssertions": {
+        "timezone": "Asia/Tokyo",
+        "showAnalog": true
+      }
+    },
+    {
+      "id": "G05",
+      "intent": "Not: 24 Aralık 23:59'dan önce teslim formunu doldur",
+      "expectedAction": "create",
+      "expectedType": "note",
+      "expectedPropAssertions": {
+        "contentIncludes": "24 Aralık"
+      }
+    },
+    {
+      "id": "G06",
+      "intent": "FDE iş başvuru linklerim için hızlı bağlantılar kutusu",
+      "expectedAction": "create",
+      "expectedType": "link",
+      "expectedPropAssertions": {
+        "minLinks": 2
+      }
+    },
+    {
+      "id": "G07",
+      "intent": "Haftalık çalışma saatlerim grafiği: Pzt 3, Sal 5, Çar 4, Per 6, Cum 5",
+      "expectedAction": "create",
+      "expectedType": "chart",
+      "expectedPropAssertions": {
+        "chartType": "bar",
+        "minDataPoints": 5
+      }
+    },
+    {
+      "id": "G08",
+      "intent": "45 dakikalık pomodoro odaklanma zamanlayıcısı ekle",
+      "expectedAction": "create",
+      "expectedType": "pomodoro",
+      "expectedPropAssertions": {
+        "focusMinutes": 45
+      }
+    },
+    {
+      "id": "G09",
+      "intent": "Günde 8 bardak su içme alışkanlık takibi",
+      "expectedAction": "create",
+      "expectedType": "habit",
+      "expectedPropAssertions": {
+        "target": 8,
+        "unit": "bardak"
+      }
+    },
+    {
+      "id": "G10",
+      "intent": "Alıntı: İçerik kodsa test edilir.",
+      "expectedAction": "create",
+      "expectedType": "note",
+      "expectedPropAssertions": {
+        "style": "quote"
+      }
+    },
+    {
+      "id": "G11",
+      "intent": "Dublin hava durumu ve 3 günlük tahmin ekle",
+      "expectedAction": "create",
+      "expectedType": "weather",
+      "expectedPropAssertions": {
+        "city": "Dublin",
+        "showForecast": true
+      }
+    },
+    {
+      "id": "G12",
+      "intent": "Aylık harcama çizgi grafiği: Eyl 4200, Eki 3800, Kas 4500, Ara 3900",
+      "expectedAction": "create",
+      "expectedType": "chart",
+      "expectedPropAssertions": {
+        "chartType": "line",
+        "minDataPoints": 4
+      }
+    }
+  ]
+}
